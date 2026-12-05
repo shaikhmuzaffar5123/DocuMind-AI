@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+node_modules/
+dist/
+
+backend/uploads/
+backend/vector_store/
+
+.vscode/
+.idea/
+*.log
+
+# Python virtual environment
+backend/venv/
+backend/.venv/
+
+# Environment files
+backend/.env
